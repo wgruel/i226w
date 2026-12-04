@@ -138,19 +138,19 @@ Sie können anhand eines gegebenen Szenarios die Auswirkungen technischer Entsch
 
 Sie können Verhalten von Software mit verschiedenen Inputs (Usereingabe, Sensoren, API-Calls), Bedingungen, Wiederholungen und Aktionen beschreiben.
 
-**Issues:** Dieselbe Logik wiedererkennen
+**Issues:** Bekannte Prinzipien neu entdecken
 
 ### LZ 5.2
 
 Sie können dasselbe Prinzip (z. B. Bedingung, Ereignis) in einer Web-App und in einem Roboterprogramm wiedererkennen.
 
-**Issues:** Dieselbe Logik wiedererkennen
+**Issues:** Bekannte Prinzipien neu entdecken
 
 ### LZ 5.3
 
 Sie können ein einfaches Roboterverhalten in einem webbasierten Editor umsetzen und anpassen.
 
-**Issues:** Programmlogik sichtbar erleben · Durch Ausprobieren verstehen
+**Issues:** Neue Werkzeuge entdecken · Eigene Ideen zum Leben erwecken
 
 ## Mindeststandard
 

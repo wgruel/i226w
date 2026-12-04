@@ -9,7 +9,7 @@ In dieser Veranstaltung lernen Sie, digitale Produkte zu konzipieren, technische
 - **Moodle:** Skripte, prüfungsrelevante Themen, ausführliche Aufgabenstellungen, Abgaben und organisatorische Informationen.
 - **GitHub → Issues:** 30 User Stories, die beschreiben, was Sie lernen und selbstständig können sollen.
 - **GitHub → Projects:** Kanban-Board für den Lehr- bzw. Lernfortschritt; Roadmap für den zeitlichen Überblick, sofern die entsprechende Ansicht eingerichtet ist.
-- [Lernziele der Veranstaltung](LERNZIELE.md): Überblick über die offiziellen Lernziele und die zugehörigen Stories.
+- [Lernziele der Veranstaltung](LERNZIELE.md): Überblick über die Lernziele und die zugehörigen Stories.
 
 ## Wie lese ich eine User Story?
 

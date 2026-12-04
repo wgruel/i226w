@@ -7,7 +7,7 @@ In dieser Veranstaltung lernen Sie, digitale Produkte zu konzipieren, technische
 ## Wo finde ich was?
 
 - **Moodle:** Skripte, prüfungsrelevante Themen, ausführliche Aufgabenstellungen, Abgaben und organisatorische Informationen.
-- **GitHub → Issues:** 27 User Stories, die beschreiben, was Sie lernen und selbstständig können sollen.
+- **GitHub → Issues:** 30 User Stories, die beschreiben, was Sie lernen und selbstständig können sollen.
 - **GitHub → Projects:** Kanban-Board für den Lehr- bzw. Lernfortschritt; Roadmap für den zeitlichen Überblick, sofern die entsprechende Ansicht eingerichtet ist.
 - [Lernziele der Veranstaltung](LERNZIELE.md): Überblick über die offiziellen Lernziele und die zugehörigen Stories.
 
@@ -41,7 +41,7 @@ Die Meilensteine beschreiben die angestrebten Ergebnisse der Sprints. Der Kanban
 | M1 – Produktkonzept | Ein nachvollziehbares Produktkonzept und einen interaktiven Prototyp entwickeln. |
 | M2 – Veröffentlichen und verbinden | Website veröffentlichen, Daten übermitteln und die Verarbeitung erklären. |
 | M3 – Verstehen und betreiben | Schnittstellen und Betrieb digitaler Produkte verstehen und beurteilen. |
-| M4 – Transfer | Programmierprinzipien auf Robotik übertragen und sich auf die Klausur vorbereiten. |
+| M4 – Beyond the Browser & Prüfungsvorbereitung | Neue Werkzeuge und interaktive Systeme entdecken; Lernfortschritt überprüfen und sich auf die Klausur vorbereiten. |
 
 ## Was bedeuten die Labels?
 
@@ -64,4 +64,4 @@ flowchart LR
   Logik --> API[Weitere Schnittstellen]
 ```
 
-Wiederkehrende Prinzipien verbinden unterschiedliche Technologien: Ereignisse, Bedingungen und Aktionen in JavaScript und Robotik; Requests und Responses bei Formularen und APIs; Datenerfassung, Verarbeitung und Speicherung bei Newslettern, Tracking und Datenbanken. Nutzen Sie die Themenlabels und Querverweise, um diese Zusammenhänge zu entdecken.
+Wiederkehrende Prinzipien verbinden unterschiedliche Technologien: Ereignisse, Bedingungen und Aktionen in JavaScript und interaktiven Systemen; Requests und Responses bei Formularen und APIs; Datenerfassung, Verarbeitung und Speicherung bei Newslettern, Tracking und Datenbanken. Nutzen Sie die Themenlabels und Querverweise, um diese Zusammenhänge zu entdecken.
